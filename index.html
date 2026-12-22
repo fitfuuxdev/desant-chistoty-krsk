@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#4E5B31;--fx2:#F05A28;--fx3:#E9E1CF}
+:root{--fx1:#4E5B31;--fx2:#F05A28;--fx3:#E9E1CF;--v12-onfx:#ffffff;--v12-g1:#98a088;--v12-g2:#c6cbbd;--v12-g3:#e6e8e2}
 
 :root{--bg:#E9E1CF;--sand:#E9E1CF;--khaki:#4E5B31;--orange:#F05A28;--ink:#1E2414;--paper:#F4EFE0;--mut:#5E6142;--line:rgba(30,36,20,.22);--disp:'Unbounded',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif;--mq-bg:#4E5B31;--mq-fg:#E9E1CF}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -120,9 +120,10 @@ h1 em{font-style:normal;color:var(--khaki)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.srvs{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div{border-left:0;border-top:3px solid var(--ink)}.strip div:first-child{border-top:0}.gal{grid-template-columns:1fr}.hero{padding-top:100px}}
 
 </style>
+ <link rel="stylesheet" href="css/fx12.css?v=12">
 <link rel="stylesheet" href="css/fx13.css?v=13">
 </head>
-<body>
+<body data-v12-decor="stars">
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -136,6 +137,7 @@ h1 em{font-style:normal;color:var(--khaki)}
 
 <main id="top">
 <section class="hero">
+<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · Норильская улица, 48</span>
@@ -148,6 +150,8 @@ h1 em{font-style:normal;color:var(--khaki)}
       <img src="img/desant-chistoty/hero-sm.webp" srcset="img/desant-chistoty/hero-sm.webp 800w, img/desant-chistoty/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="640" alt="Десант чистоты — мойка окна">
       <span class="hm-tag">5,0 · 2 оценки</span>
     </figure>
+    <figure class="v12-photo" aria-hidden="true"><img src="img/desant-chistoty/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
+    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-desant-chistoty" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-desant-chistoty" startOffset="0">ДЕСАНТ ЧИСТОТЫ · 2ГИС 5,0 · КРАСНОЯРСК ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Уборка квартир</span><i>★</i><span>Мойка окон</span><i>★</i><span>Чистка ковров</span><i>★</i><span>Удаление запахов</span><i>★</i><span>Ежедневно 09:00–21:00</span><i>★</i><span>5,0 на 2ГИС · 2 оценки</span><i>★</i><span>Уборка квартир</span><i>★</i><span>Мойка окон</span><i>★</i><span>Чистка ковров</span><i>★</i><span>Удаление запахов</span><i>★</i><span>Ежедневно 09:00–21:00</span><i>★</i><span>5,0 на 2ГИС · 2 оценки</span><i>★</i></div><div class="fx-mq-g"><span>Уборка квартир</span><i>★</i><span>Мойка окон</span><i>★</i><span>Чистка ковров</span><i>★</i><span>Удаление запахов</span><i>★</i><span>Ежедневно 09:00–21:00</span><i>★</i><span>5,0 на 2ГИС · 2 оценки</span><i>★</i><span>Уборка квартир</span><i>★</i><span>Мойка окон</span><i>★</i><span>Чистка ковров</span><i>★</i><span>Удаление запахов</span><i>★</i><span>Ежедневно 09:00–21:00</span><i>★</i><span>5,0 на 2ГИС · 2 оценки</span><i>★</i></div></div></div>
   <div class="strip">
@@ -229,7 +233,11 @@ h1 em{font-style:normal;color:var(--khaki)}
     <span>© <span data-year></span> «Десант чистоты» — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001110645903" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
+
+<div class="v12-word" aria-hidden="true">Десант чистоты</div>
 </footer>
+
+<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 5,0</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+79831432940">Позвонить</a>
@@ -239,5 +247,6 @@ h1 em{font-style:normal;color:var(--khaki)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания «Десант чистоты»","url":"https://fitfuuxdev.github.io/desant-chistoty-krsk/","image":"https://fitfuuxdev.github.io/desant-chistoty-krsk/img/desant-chistoty/og.jpg","telephone":"+79831432940","address":{"@type":"PostalAddress","streetAddress":"Норильская улица, 48","addressLocality":"Красноярск","postalCode":"660115","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.057498","longitude":"92.702799"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"2","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–вс 09:00–21:00"],"sameAs":["https://vk.ru/desant_chystoty"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Десант чистоты","item":"https://fitfuuxdev.github.io/desant-chistoty-krsk/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
+<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
